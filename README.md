@@ -67,7 +67,7 @@ make demo-shell
 
 ## Releases
 
-Releases live on the Releases page of this repository. Only released versions get tags and release entries. The v0.9.0 release is staged as a draft while the repository is private and is published only on an explicit founder order.
+Releases live on the Releases page of this repository. Only released versions get tags and release entries. Engineering-preview prereleases such as v0.9.0 and v0.9.1 may be published on this public repository; production announcements and marketing launches still require an explicit founder order.
 
 ## Agent handoff
 
@@ -75,7 +75,7 @@ Agents resuming this work start at .agents/HANDOFF.md.
 
 ## Governance
 
-This repository is private during staging. Public publishing (social posts, website changes, store listings, public repository flips, registries, campaigns) requires Craig Ross's explicit approval via craig@thox.ai, CC tommy@thox.ai. The thox.ai website additionally requires Craig's request. See the governance note in docs/DEVELOPMENT.md.
+This repository is **public** as an engineering preview. Public marketing publication (social posts, website changes, store listings, registries, campaigns) still requires Craig Ross's explicit approval via craig@thox.ai, CC tommy@thox.ai. The thox.ai website additionally requires Craig's request. See the governance note in docs/DEVELOPMENT.md.
 
 ## License
 
@@ -85,7 +85,7 @@ Apache-2.0. See LICENSE and NOTICE.md. Ginux upstream is Apache-2.0 (gmkurtzer/g
 
 ## Legal
 
-Copyright (c) 2024-2026 THOX.ai LLC. All rights reserved.
+Copyright (c) 2024-2026 THOX.ai LLC.
 
 **THOX.ai LLC**
 - CTO: Tommy Xaypanya
@@ -93,4 +93,4 @@ Copyright (c) 2024-2026 THOX.ai LLC. All rights reserved.
 
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for details.
 
-Unauthorized copying, modification, merger, publication, distribution, sublicensing, and/or selling of this software, via any medium, is strictly prohibited without prior written consent from THOX.ai LLC.
+THOX, ThoxOS, ThoxInux, MeshStack, and related marks are trademarks of THOX.ai LLC. The Apache-2.0 license covers the software in this repository; it does not grant trademark rights.
