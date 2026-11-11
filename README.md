@@ -67,7 +67,7 @@ make demo-shell
 
 ## Releases
 
-Releases live on the Releases page of this repository. Only released versions get tags and release entries. The v0.9.0 release is staged as a draft while the repository is private and is published only on an explicit founder order.
+Releases live on the [Releases page](https://github.com/Thox-ai/thoxinux/releases) of this repository. Only released versions get tags and release entries. Engineering-preview prereleases **v0.9.0** and **v0.9.1** are published; they are not production releases. Further public announcements (website, store listings, campaigns) still require founder approval as below.
 
 ## Agent handoff
 
@@ -75,7 +75,7 @@ Agents resuming this work start at .agents/HANDOFF.md.
 
 ## Governance
 
-This repository is private during staging. Public publishing (social posts, website changes, store listings, public repository flips, registries, campaigns) requires Craig Ross's explicit approval via craig@thox.ai, CC tommy@thox.ai. The thox.ai website additionally requires Craig's request. See the governance note in docs/DEVELOPMENT.md.
+This repository is **public**. Public publishing beyond the repository itself (social posts, website changes, store listings, registries, campaigns) requires Craig Ross's explicit approval via craig@thox.ai, CC tommy@thox.ai. The thox.ai website additionally requires Craig's request. See the governance note in docs/DEVELOPMENT.md.
 
 ## License
 
@@ -92,5 +92,3 @@ Copyright (c) 2024-2026 THOX.ai LLC. All rights reserved.
 - CEO: Craig Ross
 
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for details.
-
-Unauthorized copying, modification, merger, publication, distribution, sublicensing, and/or selling of this software, via any medium, is strictly prohibited without prior written consent from THOX.ai LLC.
